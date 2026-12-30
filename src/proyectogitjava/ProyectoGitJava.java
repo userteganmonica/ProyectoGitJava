@@ -15,6 +15,7 @@ public class ProyectoGitJava {
      */
     public static void main(String[] args) {
         System.out.println("Hola Git desde Netbeans");
+        System.out.println("Probando la rama de desarrollo");
     }
     
 }
